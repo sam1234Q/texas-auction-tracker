@@ -33375,3 +33375,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-11-28 23:08:27,Hubzu|94317657094,275 Maple Dr Pottsboro Tx 75076,LIVE,,417077,
 2026-11-28 23:08:45,Hubzu|94517811143,2028 Brooke Drive Sanger Tx 76266,LIVE,,258239,
 2026-11-28 23:09:44,Hubzu|94517834343,104 Westwood Ln Kerrville Tx 78028,LIVE,,411842,
+2026-11-28 23:10:18,Hubzu|94117654443,602 E Navasota St Groesbeck Tx 76642,LIVE,,499767,
+2026-11-28 23:11:44,Xome|418866003,7746 Skylark Ln San Angelo Tx 76901 418866003,LIVE,,,Not met
+2026-11-28 23:11:57,Hubzu|94517811143,2028 Brooke Drive Sanger Tx 76266,LIVE(card),,,
+2026-11-28 23:12:01,Hubzu|94517834343,104 Westwood Ln Kerrville Tx 78028,LIVE(card),,,
+2026-11-28 23:12:01,Hubzu|94117654443,602 E Navasota St Groesbeck Tx 76642,LIVE(card),,,
