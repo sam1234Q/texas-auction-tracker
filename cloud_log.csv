@@ -39282,3 +39282,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-11-29 17:27:10,Hubzu|50147514320,644 Plymouth St Alice Tx 78332,LIVE,,12768,
 2026-11-29 17:29:01,Hubzu|50147514320,644 Plymouth St Alice Tx 78332,LIVE(card),100000.0,12659,
 2026-11-29 17:31:12,Hubzu|501301851993,4011 Nettle Brook San Antonio Tx 78244,LIVE,,12526,
+2026-11-29 17:31:52,Hubzu|94617886909,14007 Briar Pl Dr Houston Tx 77077,LIVE,,,
+2026-11-29 17:32:46,Hubzu|501301851993,4011 Nettle Brook San Antonio Tx 78244,LIVE(card),150000.0,12436,
+2026-11-29 17:33:08,Hubzu|94617886909,14007 Briar Pl Dr Houston Tx 77077,LIVE(card),,,
