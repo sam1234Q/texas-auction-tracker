@@ -35823,3 +35823,16 @@ time,id,address,status,bid,seconds_left,reserve
 2026-11-30 00:21:36,ServiceLink|10765-state-highway-19-s-athens-75751-tx-united-states-cwt,10765 State Highway 19 S,LIVE,97000.0,,Not met
 2026-11-30 00:22:42,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE,,,
 2026-11-30 00:22:43,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE,,,
+2026-11-30 00:23:02,Auction.com|2211136,1906 Sholars Ave Orange Tx 2211136,UPCOMING,,172800,
+2026-11-30 00:23:11,ServiceLink|7329-county-rd-610-skidmore-78389-tx-united-states-cwt,7329 County Rd 610,LIVE,89000.0,,Not met
+2026-11-30 00:23:16,ServiceLink|1102-s-2nd-st-killeen-76541-tx-united-states-cwt,1102 S 2nd St,LIVE,54000.0,,Not met
+2026-11-30 00:23:26,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE(card),,,
+2026-11-30 00:23:26,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE(card),,,
+2026-11-30 00:23:26,ServiceLink|1218-county-road-339-ranger-76470-tx-united-states-cwt,1218 County Road 339,LIVE,169000.0,,Not met
+2026-11-30 00:23:29,Hubzu|94617861774,1302 Thompson Oilfield Rd Thompsons Tx 77481,LIVE(card),,,
+2026-11-30 00:23:52,ServiceLink|525-e-sears-st-denison-75021-tx-united-states-cwt,525 E Sears St,LIVE,51000.0,,Not met
+2026-11-30 00:24:04,ServiceLink|3307-nebraska-ave-dallas-75216-tx-united-states-cwt,3307 Nebraska Ave,LIVE,99000.0,,Not met
+2026-11-30 00:24:13,ServiceLink|937-clear-springs-drive-desoto-75115-tx-united-states-cwt,937 Clear Springs Drive,LIVE,219000.0,,Not met
+2026-11-30 00:24:47,ServiceLink|118-frost-creek-ave-groesbeck-76642-tx-united-states-cwt,118 Frost Creek Ave,LIVE,88000.0,,Not met
+2026-11-30 00:24:48,ServiceLink|1021-w-wildwood-village-mills-77663-tx-united-states-cwt,1021 W Wildwood,LIVE,73000.0,,Not met
+2026-11-30 00:24:56,ServiceLink|2405-garden-dr-greenville-75402-tx-united-states-cwt,2405 Garden Dr,LIVE,73000.0,,Not met
