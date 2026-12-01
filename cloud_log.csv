@@ -38494,3 +38494,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-01 09:46:15,Hubzu|00016811129,2985 Rodriguez St Eagle Pass Tx 78852,LIVE(card),,,
 2026-12-01 09:46:22,Hubzu|94617886909,14007 Briar Pl Dr Houston Tx 77077,LIVE(card),,,
 2026-12-01 09:46:44,Hubzu|50168874643,720 N Padre Ave Weslaco Tx 78596,LIVE,,40394,
+2026-12-01 09:48:48,Hubzu|501652085631,145 Addax Dr San Antonio Tx 78213,LIVE,,126669,
+2026-12-01 09:49:16,Hubzu|94517653388,7227 Duck Pond San Antonio Tx 78252,UNKNOWN,,,
+2026-12-01 09:49:22,Hubzu|50168874643,720 N Padre Ave Weslaco Tx 78596,LIVE(card),107000.0,40239,
+2026-12-01 09:49:39,Hubzu|94517653388,7227 Duck Pond San Antonio Tx 78252,LIVE(card),,,
+2026-12-01 09:49:39,Hubzu|501652085631,145 Addax Dr San Antonio Tx 78213,LIVE(card),219000.0,,
