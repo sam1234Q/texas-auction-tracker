@@ -36173,3 +36173,5 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-04 07:03:04,ServiceLink|3976-avocado-dr-dallas-75241-tx-united-states-trd,3976 Avocado Dr,LIVE,,,
 2026-12-04 07:04:07,Hubzu|94117654443,602 E Navasota St Groesbeck Tx 76642,LIVE,,39338,
 2026-12-04 07:04:29,Hubzu|91716978698,16210 Bantam Ridge Ct Houston Tx 77053,LIVE,,39328,
+2026-12-04 07:05:29,Hubzu|94117654443,602 E Navasota St Groesbeck Tx 76642,LIVE(card),,39273,
+2026-12-04 07:05:44,Hubzu|91716978698,16210 Bantam Ridge Ct Houston Tx 77053,LIVE(card),,39258,
