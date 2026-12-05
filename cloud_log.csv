@@ -37841,3 +37841,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-05 02:22:19,Auction.com|2271556,2919 E Pepperidge Dr Lancaster Tx 2271556,UPCOMING,2500.0,295200,
 2026-12-05 02:24:54,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,UNKNOWN,,,
 2026-12-05 02:25:19,Hubzu|90017865120,607 Sunset Blvd Lufkin Tx 75904,UNKNOWN,,,
+2026-12-05 02:26:42,Hubzu|94517811082,8233 Heartfield Lane Beaumont Tx 77706,LIVE(card),,6800,
+2026-12-05 02:26:49,Hubzu|94617807812,3306 Lambrusco Ln Ln Leander Tx 78641,LIVE,,,
+2026-12-05 02:27:18,Hubzu|90017865120,607 Sunset Blvd Lufkin Tx 75904,LIVE(card),,,
+2026-12-05 02:27:25,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,LIVE(card),,,
