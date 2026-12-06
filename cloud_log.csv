@@ -38930,3 +38930,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-06 23:31:13,Hubzu|90017494484,1410 Ray Dr Corpus Christi Tx 78411,LIVE(card),,,
 2026-12-06 23:31:17,Hubzu|90016479972,4771 Teas Ct Conroe Tx 77304,LIVE(card),,,
 2026-12-06 23:31:09,Hubzu|89117699914,2218 Joliet St Plainview Tx 79072,UNKNOWN,,,
+2026-12-06 23:31:26,Hubzu|94617698276,321 N Pine St San Antonio Tx 78202,LIVE(card),,,
+2026-12-06 23:31:29,Hubzu|00016811129,2985 Rodriguez St Eagle Pass Tx 78852,UNKNOWN,,,
+2026-12-06 23:33:04,ServiceLink|612-ml-king-jr-st-texas-city-77590-tx-united-states-cwt,612 Ml King Jr St,LIVE,38000.0,,Not met
+2026-12-06 23:33:05,ServiceLink|205-s-san-antonio-st-sabinal-78881-tx-united-states-cwt,205 S San Antonio St,LIVE,115000.0,,Not met
+2026-12-06 23:33:07,ServiceLink|168-county-rd-308-cleveland-77327-tx-united-states-cwt,168 County Rd 308,LIVE,124000.0,,Not met
