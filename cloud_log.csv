@@ -38912,3 +38912,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-06 23:24:13,Hubzu|94317835088,917 Burger St Abilene Tx 79603,LIVE,,,
 2026-12-06 23:26:58,Hubzu|90017494579,1302 13Th St Laredo Ave Zapata Tx 78076,UNKNOWN,,,
 2026-12-06 23:27:01,Hubzu|90016586870,6200 Gilbert Rd Austin Tx 78724,UNKNOWN,,,
+2026-12-06 23:27:28,Hubzu|90016586870,6200 Gilbert Rd Austin Tx 78724,LIVE(card),,,
+2026-12-06 23:27:45,Hubzu|90017494579,1302 13Th St Laredo Ave Zapata Tx 78076,LIVE(card),,,
+2026-12-06 23:28:54,Hubzu|94517811143,2028 Brooke Drive Sanger Tx 76266,UNKNOWN,,,
+2026-12-06 23:29:16,ServiceLink|3310-chalfont-dr-houston-77066-tx-united-states-cwt,3310 Chalfont Dr,LIVE,102000.0,,Not met
