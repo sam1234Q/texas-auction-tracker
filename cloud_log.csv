@@ -30977,3 +30977,30 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-07 16:51:14,ServiceLink|168-county-rd-308-cleveland-77327-tx-united-states-cwt,168 County Rd 308,LIVE,144000.0,,Not met
 2026-12-07 16:51:20,Hubzu|91717242331,1036 Laguna Cove Dr Katy Tx 77493,LIVE,,4106,
 2026-12-07 16:51:50,Hubzu|94517653388,7227 Duck Pond San Antonio Tx 78252,UNKNOWN,,,
+2026-12-07 16:52:23,Hubzu|94517601741,2959 Neches St Beaumont Tx 77701,LIVE,,0,
+2026-12-07 16:52:26,Hubzu|91716528602,4170 Wildacres Dr Houston Tx 77072,LIVE,,452,
+2026-12-07 16:52:35,Hubzu|94517653388,7227 Duck Pond San Antonio Tx 78252,LIVE(card),,,
+2026-12-07 16:52:39,Hubzu|91716528602,4170 Wildacres Dr Houston Tx 77072,LIVE(card),,442,
+2026-12-07 16:52:39,Hubzu|91717242331,1036 Laguna Cove Dr Katy Tx 77493,LIVE(card),,4042,
+2026-12-07 16:52:43,Hubzu|91717009157,21339 Park York Dr Katy Tx 77450,LIVE,,435,
+2026-12-07 16:52:51,Hubzu|94517601741,2959 Neches St Beaumont Tx 77701,LIVE(card),57430.0,2590,
+2026-12-07 16:52:53,Hubzu|94317580819,8055 Chestnut Barr Dr Converse Tx 78109,LIVE,,424,
+2026-12-07 16:53:27,Hubzu|501649684151,2007 Brookmont Conroe Tx 77301,LIVE,,0,
+2026-12-07 16:53:31,Hubzu|94317602536,52 Banyan Ct Lake Jackson Tx 77566,LIVE,,387,
+2026-12-07 16:53:31,ServiceLink|20010-texas-laurel-trl-humble-77346-tx-united-states-cwt,20010 Texas Laurel Trl,LIVE,199000.0,,Not met
+2026-12-07 16:53:34,Hubzu|94617784915,411 E Farish Ave Rosebud Tx 76570,LIVE,,,
+2026-12-07 16:53:34,Hubzu|87916768855,634 Brenna Rd Waxahachie Tx 75165,LIVE,,,
+2026-12-07 16:53:34,Hubzu|94317580817,333 Munson Ct Angleton Tx 77515,LIVE,,382,
+2026-12-07 16:53:38,Hubzu|94617858280,6716 Savanna Canyon Drive Del Valle Tx 78617,LIVE,,,
+2026-12-07 16:53:38,Hubzu|94617698140,5980 N Hwy 37 Clarksville Tx 75426,LIVE,,,
+2026-12-07 16:53:39,Hubzu|91716896042,22169 Martin Rd Montgomery Tx 77316,LIVE,,378,
+2026-12-07 16:53:47,Hubzu|91716912900,2685 Evangeline Dr Vidor Tx 77662,LIVE,,0,
+2026-12-07 16:53:47,ServiceLink|1306--crockett-ave-nederland-77627-tx-united-states-cwt,1306  Crockett Ave,LIVE,126000.0,,Not met
+2026-12-07 16:53:50,Hubzu|94617858297,6032 Beall St Houston Tx 77091,LIVE,,,
+2026-12-07 16:53:53,ServiceLink|2236-tallow-dr-portland-78374-tx-united-states-cwt,2236 Tallow Dr,LIVE,151000.0,,Not met
+2026-12-07 16:53:53,Hubzu|94317750359,4903 Gingham Check Ct Katy Tx 77449,LIVE,,,
+2026-12-07 16:53:53,ServiceLink|2408-ivory-ct-texas-city-77591-tx-united-states-cwt,2408 Ivory Ct,LIVE,128000.0,,Not met
+2026-12-07 16:53:56,Hubzu|94617832792,2303 Cedrick Cove Unit B Austin Tx 78748,LIVE,,,
+2026-12-07 16:53:58,Hubzu|94617698135,1645 County Road 460 Thorndale Tx 76577,LIVE,,,
+2026-12-07 16:53:46,Hubzu|93917494683,100 S Levy St Pilot Point Tx 76258,LIVE,,357,
+2026-12-07 16:54:00,ServiceLink|7923-thompson-rd-highlands-77562-tx-united-states-cwt,7923 Thompson Rd,LIVE,77000.0,,Not met
