@@ -34184,3 +34184,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-07 03:59:04,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,UNKNOWN,,,
 2026-12-07 03:59:20,Hubzu|91716528602,4170 Wildacres Dr Houston Tx 77072,LIVE,,46838,
 2026-12-07 03:59:22,Hubzu|90017865120,607 Sunset Blvd Lufkin Tx 75904,UNKNOWN,,,
+2026-12-07 04:01:55,Hubzu|91716528602,4170 Wildacres Dr Houston Tx 77072,LIVE(card),,46686,
+2026-12-07 04:02:00,Hubzu|92517889507,425 W Apple St Odessa Tx 79766,LIVE(card),298000.0,,
+2026-12-07 04:02:05,Hubzu|90017865120,607 Sunset Blvd Lufkin Tx 75904,LIVE(card),,,
+2026-12-07 04:02:05,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,LIVE(card),,,
+2026-12-07 04:02:57,Hubzu|94517834270,Lot 1 Block 1 Sect 9 Huntsville Tx 77340,LIVE,,413809,
