@@ -35073,3 +35073,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-07 06:54:16,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,UNKNOWN,,,
 2026-12-07 06:54:31,Hubzu|90017865120,607 Sunset Blvd Lufkin Tx 75904,UNKNOWN,,,
 2026-12-07 06:54:40,Hubzu|90617789854,2310 Sparrow Forney Tx 75126,LIVE,76000.0,111900,
+2026-12-07 06:56:37,Hubzu|94517834352,1810 Cenesia Ave Alice Tx 78332,LIVE(card),,,
+2026-12-07 06:56:52,Hubzu|90017865120,607 Sunset Blvd Lufkin Tx 75904,LIVE(card),,,
+2026-12-07 06:56:52,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,LIVE(card),,,
