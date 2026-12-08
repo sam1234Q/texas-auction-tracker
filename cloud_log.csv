@@ -35669,3 +35669,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-08 02:52:56,Xome|419816842,2101 Walker Place Boulevard Copperas Cove Tx 76522 419816842,LIVE,,57600,Not met
 2026-12-08 02:53:50,Hubzu|94517601741,2959 Neches St Beaumont Tx 77701,ENDED,,,
 2026-12-08 02:53:55,Hubzu|89117699914,2218 Joliet St Plainview Tx 79072,LIVE,,568549,
+2026-12-08 02:55:46,Hubzu|501330659914,7704 N 5Th St Mc Allen Tx 78504,UNKNOWN,,,
+2026-12-08 02:56:54,Hubzu|89117699914,2218 Joliet St Plainview Tx 79072,LIVE(card),,,
+2026-12-08 02:57:06,Hubzu|501330659914,7704 N 5Th St Mc Allen Tx 78504,LIVE(card),,,
+2026-12-08 02:57:25,Hubzu|94517601741,2959 Neches St Beaumont Tx 77701,LIVE(card),57430.0,,
