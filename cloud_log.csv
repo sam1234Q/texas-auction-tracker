@@ -32257,3 +32257,15 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-08 16:12:08,Hubzu|00017558667,18211 County Rd 2195 Whitehouse Tx 75791,LIVE,,596869,
 2026-12-08 16:12:07,Hubzu|94517718263,16202 Marcelia Drive Houston Tx 77049,UNKNOWN,,,
 2026-12-08 16:13:07,Hubzu|94517742411,2734 Burchill Road Fort Worth Tx 76105,LIVE,,0,
+2026-12-08 16:14:09,Hubzu|94517809379,10031 Inwood Dr Houston Tx 77042,LIVE(card),,23634,
+2026-12-08 16:14:14,Hubzu|00017558667,18211 County Rd 2195 Whitehouse Tx 75791,LIVE(card),,,
+2026-12-08 16:14:20,Hubzu|94117474132,343 Nw Martin Luther King Dr De Kalb Tx 75559,LIVE(card),,,
+2026-12-08 16:14:28,Auction.com|2264426,2623 Cypressvine Dr Houston Tx 2264426,LIVE,150000.0,100,Not met
+2026-12-08 16:14:32,ServiceLink|10220-waterbury-dr-providence-village-76227-tx-united-states-cwt,10220 Waterbury Dr,LIVE,169000.0,,Not met
+2026-12-08 16:14:35,ServiceLink|7803-kinglet-ct-san-antonio-78251-tx-united-states-cwt,7803 Kinglet Ct,LIVE,112500.0,,Not met
+2026-12-08 16:14:37,ServiceLink|3602-flannery-ridge-ln-houston-77047-tx-united-states-trd,3602 Flannery Ridge Ln,LIVE,236000.0,,Not met
+2026-12-08 16:14:38,ServiceLink|10005-mt-rainer-dr-austin-78747-tx-united-states-trd,10005 Mt Rainer Dr,LIVE,192000.0,,Not met
+2026-12-08 16:14:41,Hubzu|94517718263,16202 Marcelia Drive Houston Tx 77049,LIVE(card),,,
+2026-12-08 16:14:41,Hubzu|94517742411,2734 Burchill Road Fort Worth Tx 76105,LIVE(card),,,
+2026-12-08 16:14:44,Auction.com|2264459,704 Grice St Waco Tx 2264459,LIVE,130000.0,31,Not met
+2026-12-08 16:15:35,Hubzu|501121520288,181 County Road 6842 Lytle Tx 78052,UNKNOWN,,,
