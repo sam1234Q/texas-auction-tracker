@@ -31562,3 +31562,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-08 14:54:20,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,UNKNOWN,,,
 2026-12-08 14:54:50,Hubzu|501132215463,12906 Fort Belknap San Antonio Tx 78245,LIVE,,1988,
 2026-12-08 14:55:08,Hubzu|94517601413,10450 St Hwy 21 E Alto Tx 75925,LIVE(card),,1973,
+2026-12-08 14:55:30,Hubzu|501132215463,12906 Fort Belknap San Antonio Tx 78245,LIVE(card),399000.0,,
+2026-12-08 14:55:40,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,LIVE(card),,,
+2026-12-08 14:55:40,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE(card),,,
+2026-12-08 14:55:39,Hubzu|90017865120,607 Sunset Blvd Lufkin Tx 75904,LIVE,,543859,
+2026-12-08 14:55:44,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE(card),,,
