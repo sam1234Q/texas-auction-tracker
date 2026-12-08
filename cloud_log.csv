@@ -31097,3 +31097,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-08 13:25:51,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE,,,
 2026-12-08 13:25:51,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE,,,
 2026-12-08 13:26:32,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,UNKNOWN,,,
+2026-12-08 13:29:14,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,LIVE(card),,,
+2026-12-08 13:29:14,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE(card),,,
+2026-12-08 13:29:18,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE(card),,,
