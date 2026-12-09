@@ -34301,3 +34301,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-09 12:22:42,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE(card),,,
 2026-12-09 12:22:42,Hubzu|90617790006,200 Silvercrest Ln Jarrell Tx 76537,LIVE,,,
 2026-12-09 12:24:16,Hubzu|501801303551,106 County Road 2672 Devine Tx 78016,LIVE,,0,
+2026-12-09 12:24:29,Hubzu|90017494579,1302 13Th St Laredo Ave Zapata Tx 78076,UNKNOWN,,,
+2026-12-09 12:24:32,Hubzu|90016586870,6200 Gilbert Rd Austin Tx 78724,UNKNOWN,,,
+2026-12-09 12:26:14,Hubzu|90016586870,6200 Gilbert Rd Austin Tx 78724,LIVE(card),,,
+2026-12-09 12:26:19,Hubzu|501801303551,106 County Road 2672 Devine Tx 78016,LIVE(card),114000.0,30823,
