@@ -38438,3 +38438,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-09 04:26:14,Hubzu|94117654443,602 E Navasota St Groesbeck Tx 76642,LIVE,,221610,
 2026-12-09 04:26:40,Hubzu|94617807812,3306 Lambrusco Ln Ln Leander Tx 78641,LIVE,,,
 2026-12-09 04:26:38,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,UNKNOWN,,,
+2026-12-09 04:28:39,Hubzu|94617650883,5816 Steeplewood Dr North Richland Hills Tx 76180,LIVE,107000.0,124260,
+2026-12-09 04:29:04,Hubzu|501823932011,4940 Mile 10 Mercedes Tx 78570,LIVE(card),115000.0,59458,
+2026-12-09 04:29:11,Hubzu|94117654443,602 E Navasota St Groesbeck Tx 76642,LIVE(card),,,
+2026-12-09 04:29:33,Hubzu|91716528602,4170 Wildacres Dr Houston Tx 77072,LIVE(card),,,
+2026-12-09 04:29:39,Hubzu|94517811115,3511 Tanglewilde Road Houston Tx 77063,LIVE(card),,,
