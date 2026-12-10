@@ -30078,3 +30078,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-10 03:39:14,Hubzu|501497074419,10723 County Sights San Antonio Tx 78245,UNKNOWN,,,
 2026-12-10 03:39:14,Hubzu|501110772077,5795 Saint Andrews Schertz Tx 78108,UNKNOWN,,,
 2026-12-10 03:41:12,Hubzu|94317625309,2009 S 15Th St Temple Tx 76504,LIVE,,569913,
+2026-12-10 03:41:58,Hubzu|94517718263,16202 Marcelia Drive Houston Tx 77049,UNKNOWN,,,
+2026-12-10 03:43:11,Hubzu|501497074419,10723 County Sights San Antonio Tx 78245,LIVE(card),,,
+2026-12-10 03:43:22,Hubzu|94317625309,2009 S 15Th St Temple Tx 76504,LIVE(card),,,
+2026-12-10 03:43:27,Hubzu|94517718263,16202 Marcelia Drive Houston Tx 77049,LIVE(card),,,
+2026-12-10 03:43:27,Hubzu|501110772077,5795 Saint Andrews Schertz Tx 78108,LIVE(card),,,
