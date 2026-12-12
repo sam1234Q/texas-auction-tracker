@@ -33971,3 +33971,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-12 16:50:56,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE,,,
 2026-12-12 16:51:42,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,UNKNOWN,,,
 2026-12-12 16:52:53,Hubzu|00017865121,184 Hilldale Dr Nederland Tx 77627,LIVE,,515224,
+2026-12-12 16:53:27,Hubzu|00017865121,184 Hilldale Dr Nederland Tx 77627,LIVE(card),,,
+2026-12-12 16:53:48,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,LIVE(card),,,
+2026-12-12 16:53:53,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE(card),,,
+2026-12-12 16:53:53,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE(card),,,
