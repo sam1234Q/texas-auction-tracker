@@ -33189,3 +33189,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-12 14:00:16,Hubzu|94517601064,386 Hidden Oaks Lane Elgin Tx 78621,LIVE,,991,
 2026-12-12 14:00:19,Hubzu|94517834270,Lot 1 Block 1 Sect 9 Huntsville Tx 77340,UNKNOWN,,,
 2026-12-12 14:01:36,Hubzu|501530079442,1501 Beefmaster Mercedes Tx 78570,LIVE,,716289,
+2026-12-12 14:02:28,Hubzu|94517834270,Lot 1 Block 1 Sect 9 Huntsville Tx 77340,LIVE(card),,,
+2026-12-12 14:02:33,Hubzu|501530079442,1501 Beefmaster Mercedes Tx 78570,LIVE(card),,,
+2026-12-12 14:02:45,Hubzu|94517601064,386 Hidden Oaks Lane Elgin Tx 78621,LIVE(card),,856,
