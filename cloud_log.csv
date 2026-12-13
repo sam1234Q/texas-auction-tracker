@@ -34473,3 +34473,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-13 21:11:24,Hubzu|501301851993,4011 Nettle Brook San Antonio Tx 78244,LIVE,,172111,
 2026-12-13 21:11:23,Auction.com|2223834,18712 Encinal Trl Magnolia Tx 2223834,LIVE,94000.0,172800,
 2026-12-13 21:11:26,Hubzu|501649684151,2007 Brookmont Conroe Tx 77301,LIVE,,85710,
+2026-12-13 21:14:10,Hubzu|501301851993,4011 Nettle Brook San Antonio Tx 78244,LIVE(card),150000.0,,
+2026-12-13 21:14:22,Hubzu|93917789996,3070 Deer Ridge Dr Rockwall Tx 75032,LIVE(card),212000.0,,
+2026-12-13 21:14:25,Hubzu|501649684151,2007 Brookmont Conroe Tx 77301,LIVE(card),338000.0,85536,
