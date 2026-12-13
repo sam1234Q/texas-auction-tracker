@@ -34607,3 +34607,51 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-13 22:01:50,ServiceLink|612-ml-king-jr-st-texas-city-77590-tx-united-states-cwt,612 Ml King Jr St,LIVE,45000.0,,Not met
 2026-12-13 22:01:50,ServiceLink|205-s-san-antonio-st-sabinal-78881-tx-united-states-cwt,205 S San Antonio St,LIVE,120000.0,,Not met
 2026-12-13 22:01:51,ServiceLink|168-county-rd-308-cleveland-77327-tx-united-states-cwt,168 County Rd 308,LIVE,121000.0,,Not met
+2026-12-13 22:03:17,Hubzu|501497074419,10723 County Sights San Antonio Tx 78245,LIVE(card),164000.0,,
+2026-12-13 22:03:28,Hubzu|501977909440,166 Private Rd 1387 Morgan Tx 76671,LIVE(card),159000.0,,
+2026-12-13 22:03:28,Hubzu|501503429584,1923 S Border Ave Weslaco Tx 78596,UNKNOWN,,,
+2026-12-13 22:03:34,Hubzu|00016811129,2985 Rodriguez St Eagle Pass Tx 78852,LIVE(card),,,
+2026-12-13 22:03:42,ServiceLink|20010-texas-laurel-trl-humble-77346-tx-united-states-cwt,20010 Texas Laurel Trl,LIVE,184000.0,,Not met
+2026-12-13 22:03:46,Hubzu|94617784915,411 E Farish Ave Rosebud Tx 76570,LIVE,,,
+2026-12-13 22:03:46,Hubzu|87916768855,634 Brenna Rd Waxahachie Tx 75165,LIVE,,,
+2026-12-13 22:03:49,Hubzu|94617858280,6716 Savanna Canyon Drive Del Valle Tx 78617,LIVE,,,
+2026-12-13 22:03:49,Hubzu|94617698140,5980 N Hwy 37 Clarksville Tx 75426,LIVE,,,
+2026-12-13 22:03:57,ServiceLink|1306--crockett-ave-nederland-77627-tx-united-states-cwt,1306  Crockett Ave,LIVE,113000.0,,Not met
+2026-12-13 22:03:59,Hubzu|94617858297,6032 Beall St Houston Tx 77091,LIVE,,,
+2026-12-13 22:04:02,Hubzu|94317750359,4903 Gingham Check Ct Katy Tx 77449,LIVE,,,
+2026-12-13 22:04:01,ServiceLink|2236-tallow-dr-portland-78374-tx-united-states-cwt,2236 Tallow Dr,LIVE,133000.0,,Not met
+2026-12-13 22:04:02,ServiceLink|2408-ivory-ct-texas-city-77591-tx-united-states-cwt,2408 Ivory Ct,LIVE,107000.0,,Not met
+2026-12-13 22:04:05,Hubzu|94617832792,2303 Cedrick Cove Unit B Austin Tx 78748,LIVE,,,
+2026-12-13 22:04:05,ServiceLink|1314-casa-verde-dr-corpus-christi-78411-tx-united-states-cwt,1314 Casa Verde Dr,LIVE,61000.0,,Not met
+2026-12-13 22:04:03,Hubzu|00017865121,184 Hilldale Dr Nederland Tx 77627,LIVE,,410152,
+2026-12-13 22:04:06,ServiceLink|2701-tack-dr-mission-78572-tx-united-states-cwt,2701 Tack Dr,LIVE,42000.0,,Not met
+2026-12-13 22:04:08,Hubzu|94617698135,1645 County Road 460 Thorndale Tx 76577,LIVE,,,
+2026-12-13 22:04:09,ServiceLink|7923-thompson-rd-highlands-77562-tx-united-states-cwt,7923 Thompson Rd,LIVE,60000.0,,Not met
+2026-12-13 22:04:26,ServiceLink|31423-w-timberloch-trl-magnolia-77355-tx-united-states-cwt,31423 W Timberloch Trl,LIVE,103000.0,,Not met
+2026-12-13 22:04:28,ServiceLink|6151-w-us-highway-175-kaufman-75142-tx-united-states-cwt,6151 W Us Highway 175,LIVE,168000.0,,Not met
+2026-12-13 22:04:28,Hubzu|90016123066,21459 C R 119 Tyler Tx 75703,UNKNOWN,,,
+2026-12-13 22:04:45,ServiceLink|1846-indigo-ln-heartland-75126-tx-united-states-cwt,1846 Indigo Ln,LIVE,121000.0,,Not met
+2026-12-13 22:04:48,ServiceLink|1216-cedar-cove-pl-royse-city-75189-tx-united-states-cwt,1216 Cedar Cove Pl,LIVE,151000.0,,Not met
+2026-12-13 22:04:50,Hubzu|94317834217,14634 Monterey Cypress Dr Houston Tx 77068,LIVE,,,
+2026-12-13 22:04:52,Hubzu|94317654887,25154 Bells Canyon Dr Porter Tx 77365,LIVE,,,
+2026-12-13 22:04:55,ServiceLink|1911-w-ada-dr-orange-77632-tx-united-states-cwt,1911 W Ada Dr,LIVE,110000.0,,Not met
+2026-12-13 22:04:56,ServiceLink|2116-laurel-st-bay-city-77414-tx-united-states-cwt,2116 Laurel St,LIVE,68000.0,,Not met
+2026-12-13 22:04:57,ServiceLink|1511-castlerock-dr-houston-77090-tx-united-states-cwt,1511 Castlerock Dr,LIVE,118000.0,,Not met
+2026-12-13 22:04:57,ServiceLink|1213-arapahoe-midland-79705-tx-united-states-cwt,1213 Arapahoe,LIVE,76000.0,,Not met
+2026-12-13 22:04:58,ServiceLink|502-n-7th-st-copperas-cove-76522-tx-united-states-cwt,502 N 7Th St,LIVE,52000.0,,Not met
+2026-12-13 22:04:59,ServiceLink|9141-johns-rd-alvarado-76009-tx-united-states-cwt,9141 Johns Rd,LIVE,96000.0,,Not met
+2026-12-13 22:05:00,Hubzu|94617674922,1615 Enfield Rd Austin Tx 78703,LIVE,,,
+2026-12-13 22:05:00,ServiceLink|3722-woodchase-dr-unit---63-houston-77042-tx-united-states-cwt,3722 Woodchase Dr Unit # 63,LIVE,52000.0,,Not met
+2026-12-13 22:05:02,Hubzu|94317603290,5602 Chuckwagon Cir Killeen Tx 76542,LIVE,,,
+2026-12-13 22:05:02,ServiceLink|2014-jerry-st-denison-75020-tx-united-states-cwt,2014 Jerry St,LIVE,104000.0,,Not met
+2026-12-13 22:05:04,ServiceLink|9707-yuma-st-houston-77029-tx-united-states-cwt,9707 Yuma St,LIVE,76000.0,,Not met
+2026-12-13 22:05:05,ServiceLink|5708-kentucky-st-joshua-76058-tx-united-states-cwt,5708 Kentucky St,LIVE,76000.0,,Not met
+2026-12-13 22:05:06,ServiceLink|8285-san-bruno-st-beaumont-77708-tx-united-states-cwt,8285 San Bruno St,LIVE,65000.0,,Not met
+2026-12-13 22:05:09,ServiceLink|4816-tulip-ave-amarillo-79110-tx-united-states-cwt,4816 Tulip Ave,LIVE,109000.0,,Not met
+2026-12-13 22:05:10,ServiceLink|947-county-road-1131-cumby-75433-tx-united-states-cwt,947 County Road 1131,LIVE,68000.0,,Not met
+2026-12-13 22:05:09,ServiceLink|12134-mustang-ave-willis-77378-tx-united-states-cwt,12134 Mustang Ave,LIVE,157000.0,,Not met
+2026-12-13 22:05:11,ServiceLink|4507-lyons-ave-houston-77020-tx-united-states-cwt,4507 Lyons Ave,LIVE,85000.0,,Not met
+2026-12-13 22:05:12,ServiceLink|1523-avenue-l-danbury-77534-tx-united-states-cwt,1523 Avenue L,LIVE,67000.0,,Not met
+2026-12-13 22:05:12,ServiceLink|4940-park-st-beaumont-77705-tx-united-states-cwt,4940 Park St,LIVE,81000.0,,Not met
+2026-12-13 22:05:13,ServiceLink|310--county-road-4231-mount-pleasant-75455-tx-united-states-cwt,310  County Road 4231,LIVE,73000.0,,Not met
+2026-12-13 22:05:13,ServiceLink|4723-39th-st-lubbock-79414-tx-united-states-cwt,4723 39Th St,LIVE,49000.0,,Not met
