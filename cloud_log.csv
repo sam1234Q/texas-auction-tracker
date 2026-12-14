@@ -32170,3 +32170,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-14 13:38:13,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE,,,
 2026-12-14 13:38:15,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE,,,
 2026-12-14 13:38:56,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,UNKNOWN,,,
+2026-12-14 13:40:37,Hubzu|9321813311,309 Mcdaniel St Mineola Tx 75773,LIVE,,36491,
+2026-12-14 13:40:45,Hubzu|9321813311,309 Mcdaniel St Mineola Tx 75773,LIVE(card),78400.0,36486,
+2026-12-14 13:41:12,Hubzu|90016896741,12519 Garden Gale Ln Houston Tx 77044,LIVE(card),,,
+2026-12-14 13:41:16,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE(card),,,
+2026-12-14 13:41:16,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE(card),,,
