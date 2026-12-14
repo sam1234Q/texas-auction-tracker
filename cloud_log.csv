@@ -32384,3 +32384,9 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-14 14:10:30,Auction.com|2223791,2802 County Road 2212 Pittsburg Tx 2223791,LIVE,2500.0,,
 2026-12-14 14:10:32,Auction.com|2185872,234 Moore St Richwood Tx 2185872,LIVE,2500.0,,
 2026-12-14 14:11:11,Hubzu|94517603808,1226 Parkerhaven Court Houston Tx 77008,UNKNOWN,,,
+2026-12-14 14:12:41,Hubzu|91716912900,2685 Evangeline Dr Vidor Tx 77662,LIVE,,10037,
+2026-12-14 14:12:45,Auction.com|2264669,212 S Homer Ave Wells Tx 2264669,LIVE,48300.0,13920,Not met
+2026-12-14 14:13:23,Auction.com|2201792,9592 W 7Th St Texarkana Tx 2201792,LIVE,2500.0,,
+2026-12-14 14:13:25,Hubzu|91716912900,2685 Evangeline Dr Vidor Tx 77662,LIVE(card),,9997,
+2026-12-14 14:13:37,Hubzu|94517603808,1226 Parkerhaven Court Houston Tx 77008,LIVE(card),,,
+2026-12-14 14:14:20,Hubzu|00017865121,184 Hilldale Dr Nederland Tx 77627,LIVE,,351938,
