@@ -31992,3 +31992,10 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-16 16:22:34,Auction.com|2219961,2741 Bluebonnet Ridge Dr Conroe Tx 2219961,LIVE,77000.0,86400,
 2026-12-16 16:23:24,Auction.com|2272362,102 S Avenue F Freeport Tx 2272362,LIVE,77000.0,86400,
 2026-12-16 16:24:29,Auction.com|2272078,1920 Briarcrest Ln Arlington Tx 2272078,UPCOMING,,1726527,
+2026-12-16 16:25:57,Hubzu|94317811366,134 Double C Dr Cedar Creek Tx 78612,LIVE,,,
+2026-12-16 16:26:07,Hubzu|94317835578,3500 Dusty Miller Rd Aubrey Tx 76227,LIVE,,,
+2026-12-16 16:26:30,Auction.com|2267416,25209 Pastoral Trl Porter Tx 2267416,LIVE,2500.0,215,Not met
+2026-12-16 16:26:51,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE,,,
+2026-12-16 16:26:54,Hubzu|94317811366,134 Double C Dr Cedar Creek Tx 78612,LIVE(card),,,
+2026-12-16 16:26:57,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE,,,
+2026-12-16 16:27:04,Hubzu|94317835578,3500 Dusty Miller Rd Aubrey Tx 76227,LIVE(card),,,
