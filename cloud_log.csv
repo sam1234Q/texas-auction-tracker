@@ -35585,3 +35585,5 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-16 06:37:09,Xome|428393110,1715 Austin Ave Brownwood Tx 76801 428393110,LIVE,40000.0,46800,Not met
 2026-12-16 06:39:15,Xome|431019747,4171 County Road 599 Farmersville Tx 75442 431019747,ENDED,647500.0,,Not met
 2026-12-16 06:45:35,Xome|429324609,327 Avenue B Port Neches Tx 77651 429324609,LIVE,,46800,Not met
+2026-12-16 06:46:20,Hubzu|501849128649,11338 Enclave Run San Antonio Tx 78213,UNKNOWN,,,
+2026-12-16 06:47:46,Hubzu|501849128649,11338 Enclave Run San Antonio Tx 78213,LIVE(card),,,
