@@ -33637,3 +33637,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-16 18:54:47,Auction.com|2194002,2647 Materhorn Dr Dallas Tx 2194002,LIVE,43100.0,86400,
 2026-12-16 18:54:42,Auction.com|2219961,2741 Bluebonnet Ridge Dr Conroe Tx 2219961,UNKNOWN,,,
 2026-12-16 18:55:20,Auction.com|2272362,102 S Avenue F Freeport Tx 2272362,LIVE,43100.0,86400,
+2026-12-16 18:56:57,Hubzu|94317700868,112 Cravens Dr Silsbee Tx 77656,LIVE,,,
+2026-12-16 18:57:28,Hubzu|94317700868,112 Cravens Dr Silsbee Tx 77656,LIVE(card),,,
+2026-12-16 18:58:10,Auction.com|2223834,18712 Encinal Trl Magnolia Tx 2223834,LIVE,43100.0,86400,
