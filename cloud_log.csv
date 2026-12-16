@@ -33163,3 +33163,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-16 18:07:11,Auction.com|2284252,3502 Southmore Blvd Houston Tx 2284252,UPCOMING,2500.0,410400,
 2026-12-16 18:07:48,Auction.com|2243887,908 Fannin St George West Tx 2243887,UNKNOWN,,,
 2026-12-16 18:08:16,Hubzu|94517718265,19138 County Rd 520A Brazoria Tx 77422,LIVE,,523589,
+2026-12-16 18:09:26,Auction.com|2253127,1511 Villa Flores San Antonio Tx 2253127,LIVE,123700.0,97200,Not met
+2026-12-16 18:10:16,Hubzu|94317602355,1405 Cedar Dr Gladewater Tx 75647,LIVE(card),,2985,
+2026-12-16 18:10:26,Hubzu|94517718265,19138 County Rd 520A Brazoria Tx 77422,LIVE(card),,,
