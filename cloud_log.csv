@@ -35821,3 +35821,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-17 20:25:08,Auction.com|2240703,18230 County Road 2529 Eustace Tx 2240703,LIVE,99000.0,68,Not met
 2026-12-17 20:25:21,Hubzu|91717513966,639 Harris Ridge Dr Arlington Tx 76002,LIVE,107000.0,87300,
 2026-12-17 20:25:41,Auction.com|2284890,3908 Linkwood Dr Aledo Tx 2284890,LIVE,150000.0,826,Not met
+2026-12-17 20:26:01,Auction.com|2258810,782 Ray Rd Wichita Falls Tx 2258810,UPCOMING,2500.0,144000,
+2026-12-17 20:26:10,Auction.com|2258841,509 W Main St Kirbyville Tx 2258841,UPCOMING,2500.0,144000,
+2026-12-17 20:26:19,Auction.com|2233025,703 E Walker St League City Tx 2233025,UNKNOWN,,,
+2026-12-17 20:26:25,Auction.com|2287081,2707 Tracy Ln Highlands Tx 2287081,UNKNOWN,,,
