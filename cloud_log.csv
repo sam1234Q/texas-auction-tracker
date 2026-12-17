@@ -38300,3 +38300,9 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-17 13:33:36,Hubzu|50147514320,644 Plymouth St Alice Tx 78332,LIVE,,545169,
 2026-12-17 13:34:15,Auction.com|2279136,2417 Us Highway 259 N Daingerfield Tx 2279136,LIVE,75000.0,23820,Not met
 2026-12-17 13:34:41,Auction.com|2279347,826 Rosewick St Houston Tx 2279347,UNKNOWN,,,
+2026-12-17 13:35:59,Hubzu|501849128649,11338 Enclave Run San Antonio Tx 78213,LIVE,,545037,
+2026-12-17 13:36:44,Hubzu|50147514320,644 Plymouth St Alice Tx 78332,LIVE(card),,,
+2026-12-17 13:36:50,Hubzu|94517811183,3101 Lockheed Dr Midland Tx 79701,LIVE(card),217240.0,,
+2026-12-17 13:36:50,Hubzu|91717701891,625 Delano St Waco Tx 76704,LIVE(card),130000.0,,
+2026-12-17 13:37:03,Hubzu|501849128649,11338 Enclave Run San Antonio Tx 78213,LIVE(card),,,
+2026-12-17 13:37:03,Hubzu|501983198570,9658 S Foster Rd San Antonio Tx 78222,LIVE(card),,,
