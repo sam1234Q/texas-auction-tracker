@@ -38668,3 +38668,13 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-17 14:58:22,Auction.com|2239864,4423 W Oak Trl Granbury Tx 2239864,UNKNOWN,,,
 2026-12-17 15:00:05,Auction.com|2261170,834 Iowa St San Antonio Tx 2261170,LIVE,85000.0,102,Not met
 2026-12-17 15:00:08,Auction.com|2261214,127 Lowrey Cir Springtown Tx 2261214,UNKNOWN,,,
+2026-12-17 15:00:52,Auction.com|2277814,834 Iowa St San Antonio Tx 2277814,LIVE,85000.0,53,Not met
+2026-12-17 15:01:05,Hubzu|91716914316,1066 Chapman St San Benito Tx 78586,LIVE,,,
+2026-12-17 15:01:33,Hubzu|91717102034,509 Blanco Dr Desoto Tx 75115,LIVE,,,
+2026-12-17 15:02:04,Hubzu|91717102034,509 Blanco Dr Desoto Tx 75115,LIVE(card),,,
+2026-12-17 15:02:04,Hubzu|91716914316,1066 Chapman St San Benito Tx 78586,LIVE(card),,,
+2026-12-17 15:02:15,Hubzu|94617862123,4512 Mahogany Ln Copper Canyon Tx 75077,LIVE,,,
+2026-12-17 15:02:17,Hubzu|87916430157,4514 N Heron Dr Seabrook Tx 77586,LIVE,,,
+2026-12-17 15:02:21,Hubzu|87916175166,1340 Driftwood St Vidor Tx 77662,LIVE,,,
+2026-12-17 15:02:38,Hubzu|91717216338,8921 Luciano Rdg Seguin Tx 78155,LIVE,,,
+2026-12-17 15:02:40,Hubzu|91717278966,15627 Countesswells Dr Humble Tx 77346,LIVE,,,
