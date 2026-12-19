@@ -34747,3 +34747,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-19 15:47:37,Hubzu|94317866188,351 Stone Oak Dr Inez Tx 77968,LIVE,,,
 2026-12-19 15:48:41,Hubzu|94617861765,841 Rachel St Houston Tx 77091,LIVE,,,
 2026-12-19 15:48:57,Hubzu|94617698252,4535 Ohio Garden Rd Fort Worth Tx 76114,LIVE,,,
+2026-12-19 15:50:25,Hubzu|94617698252,4535 Ohio Garden Rd Fort Worth Tx 76114,LIVE(card),,,
+2026-12-19 15:50:28,Hubzu|94317866188,351 Stone Oak Dr Inez Tx 77968,LIVE(card),,,
+2026-12-19 15:50:28,Hubzu|94617861765,841 Rachel St Houston Tx 77091,LIVE(card),,,
+2026-12-19 15:50:28,Hubzu|94617807799,1434 Gibbs St San Antonio Tx 78202,LIVE(card),,,
