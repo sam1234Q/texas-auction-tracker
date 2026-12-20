@@ -32975,3 +32975,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-20 05:07:12,Hubzu|87916699234,902 S Center St Archer City Tx 76351,LIVE,,,
 2026-12-20 05:08:00,Hubzu|94617866098,7321 Bandera Ranch Trl Austin Tx 78750,LIVE,,,
 2026-12-20 05:09:02,Hubzu|94317788991,428 Liberty Pl Grand Prairie Tx 75052,LIVE,,,
+2026-12-20 05:10:05,Hubzu|91717678340,1026 Red Alder Cir Houston Tx 77073,LIVE,,,
+2026-12-20 05:10:12,Hubzu|94617698245,800 Meandering Woods Dr Keller Tx 76248,LIVE,,,
+2026-12-20 05:10:40,Hubzu|87916699234,902 S Center St Archer City Tx 76351,LIVE(card),,,
+2026-12-20 05:10:45,Hubzu|91717678340,1026 Red Alder Cir Houston Tx 77073,LIVE(card),,,
+2026-12-20 05:10:48,Hubzu|94617698245,800 Meandering Woods Dr Keller Tx 76248,LIVE(card),,,
