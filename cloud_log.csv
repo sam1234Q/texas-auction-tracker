@@ -32494,3 +32494,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-20 03:58:49,Hubzu|94317835088,917 Burger St Abilene Tx 79603,LIVE,176000.0,122460,
 2026-12-20 03:58:58,Hubzu|94317865316,5909 Crestberry Ln Sachse Tx 75048,LIVE,,,
 2026-12-20 03:59:10,Hubzu|94617651322,605 Squires Row San Antonio Tx 78213,LIVE,,,
+2026-12-20 04:00:49,Hubzu|94517861170,13922 Blue Vista Dr Sugar Land Tx 77498,UNKNOWN,,,
+2026-12-20 04:01:09,Hubzu|94617720022,7233 Black Panda Trl Del Valle Tx 78617,LIVE,,,
+2026-12-20 04:01:34,Hubzu|94517861170,13922 Blue Vista Dr Sugar Land Tx 77498,LIVE(card),,,
+2026-12-20 04:01:40,Hubzu|94317653320,402 E 96Th St Odessa Tx 79765,LIVE(card),,,
+2026-12-20 04:01:51,Hubzu|94617720022,7233 Black Panda Trl Del Valle Tx 78617,LIVE(card),,,
