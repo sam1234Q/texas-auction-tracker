@@ -35018,3 +35018,12 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-21 13:59:16,Auction.com|2247954,502 Christi Ln Southmayd Tx 2247954,UNKNOWN,,,
 2026-12-21 14:00:30,Hubzu|94617831335,5307 Stratton Dr Dallas Tx 75241,LIVE,,,
 2026-12-21 14:00:51,Hubzu|501809645130,7817 Longbow Ln Arlington Tx 76002,LIVE,,975546,
+2026-12-21 14:01:45,Hubzu|501809645130,7817 Longbow Ln Arlington Tx 76002,LIVE(card),,,
+2026-12-21 14:02:09,Hubzu|94617831335,5307 Stratton Dr Dallas Tx 75241,LIVE(card),,,
+2026-12-21 14:02:09,Auction.com|2258807,17070 Private Road 7603 Brownsboro Tx 2258807,LIVE,150000.0,15240,Not met
+2026-12-21 14:02:18,Auction.com|2278339,3402 Garrott St Houston Tx 2278339,UNKNOWN,,,
+2026-12-21 14:02:31,Auction.com|2270208,17070 Private Road 7603 Brownsboro Tx 2270208,LIVE,150000.0,15240,Not met
+2026-12-21 14:02:59,Hubzu|94617866142,16713 Marcello Dr Pflugerville Tx 78660,LIVE,,,
+2026-12-21 14:03:13,Auction.com|2278768,17070 Private Road 7603 Brownsboro Tx 2278768,LIVE,150000.0,15180,Not met
+2026-12-21 14:04:00,Auction.com|2211146,2919 E Pepperidge Dr Lancaster Tx 2211146,UNKNOWN,,,
+2026-12-21 14:04:10,Hubzu|94117474142,7128 Panther Run Orange Tx 77632,LIVE,,89734,
