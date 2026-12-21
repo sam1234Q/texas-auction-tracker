@@ -34688,3 +34688,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-21 23:50:17,Hubzu|94617698145,4222 Autumn Meadow Dr Katy Tx 77449,LIVE,,,
 2026-12-21 23:50:19,Hubzu|94317861146,1506 45Th St Lubbock Tx 79412,LIVE,,,
 2026-12-21 23:50:25,Hubzu|94617866071,319 Valley Spring Dr Arlington Tx 76018,LIVE,,,
+2026-12-21 23:53:26,Hubzu|94617698145,4222 Autumn Meadow Dr Katy Tx 77449,LIVE(card),,,
+2026-12-21 23:53:26,Hubzu|94317861146,1506 45Th St Lubbock Tx 79412,LIVE(card),,,
+2026-12-21 23:53:29,Hubzu|94617831337,113 Old Bridge Lk Houston Tx 77069,LIVE(card),,,
+2026-12-21 23:53:33,Hubzu|94617866071,319 Valley Spring Dr Arlington Tx 76018,LIVE(card),,,
