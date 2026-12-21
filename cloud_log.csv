@@ -35092,3 +35092,12 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-21 14:16:26,Auction.com|2279297,2465 Still Brook Dr Corpus Christi Tx 2279297,LIVE,100000.0,22200,Not met
 2026-12-21 14:16:15,Auction.com|2279267,18230 County Road 2529 Eustace Tx 2279267,UNKNOWN,,,
 2026-12-21 14:17:36,Hubzu|94317789582,596 Devon St Beaumont Tx 77707,LIVE,,,
+2026-12-21 14:18:50,Hubzu|91717090681,4907 Wigton Dr Houston Tx 77096,LIVE,,13266,
+2026-12-21 14:19:03,Hubzu|94617698137,1915 Dellhaven Dr San Antonio Tx 78220,LIVE,,,
+2026-12-21 14:19:10,Hubzu|94617831116,9334 Concourse Dr Houston Tx 77036,LIVE,,,
+2026-12-21 14:19:24,Hubzu|91717090681,4907 Wigton Dr Houston Tx 77096,LIVE(card),,13238,
+2026-12-21 14:19:39,Hubzu|94617831116,9334 Concourse Dr Houston Tx 77036,LIVE(card),,,
+2026-12-21 14:19:52,Hubzu|94317789582,596 Devon St Beaumont Tx 77707,LIVE(card),,,
+2026-12-21 14:19:55,Hubzu|94617698137,1915 Dellhaven Dr San Antonio Tx 78220,LIVE(card),,,
+2026-12-21 14:20:32,Hubzu|87916699234,902 S Center St Archer City Tx 76351,LIVE,,,
+2026-12-21 14:20:49,Hubzu|50131431841,4803 Hamilton Wolfe Unit 310 San Antonio Tx 78240,LIVE,,23948,
