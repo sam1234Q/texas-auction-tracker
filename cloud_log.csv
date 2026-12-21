@@ -32369,3 +32369,22 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-21 20:33:12,ServiceLink|3015-friar-point-rd-houston-77051-tx-united-states-cwt,3015 Friar Point Rd,LIVE,112000.0,,Not met
 2026-12-21 20:33:30,Auction.com|2284890,3908 Linkwood Dr Aledo Tx 2284890,LIVE,170000.0,66,Not met
 2026-12-21 20:33:47,Hubzu|90017513230,406 Spring Lakes Haven Spring Tx 77373,LIVE,,0,
+2026-12-21 20:34:46,Hubzu|94317811366,134 Double C Dr Cedar Creek Tx 78612,LIVE,,,
+2026-12-21 20:34:46,Hubzu|94317835578,3500 Dusty Miller Rd Aubrey Tx 76227,LIVE,,,
+2026-12-21 20:34:48,Hubzu|94517718263,16202 Marcelia Drive Houston Tx 77049,UNKNOWN,,,
+2026-12-21 20:34:52,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE,,,
+2026-12-21 20:34:52,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE,,,
+2026-12-21 20:35:14,Hubzu|501652085631,145 Addax Dr San Antonio Tx 78213,ENDED,,,
+2026-12-21 20:35:14,Auction.com|2240535,2310 S Main St Vidor Tx 2240535,UPCOMING,2500.0,59040,
+2026-12-21 20:35:16,Hubzu|501413660933,3715 Newton Bay San Antonio Tx 78223,ENDED,,,
+2026-12-21 20:35:24,Hubzu|94517742519,12925 John Reynolds Rd Galveston Tx 77554,LIVE(card),,,
+2026-12-21 20:35:24,Hubzu|90017513230,406 Spring Lakes Haven Spring Tx 77373,LIVE(card),,,
+2026-12-21 20:35:32,Auction.com|2259273,13002 El Marro St San Antonio Tx 2259273,LIVE,115000.0,56,Not met
+2026-12-21 20:35:40,Hubzu|94317811366,134 Double C Dr Cedar Creek Tx 78612,LIVE(card),,,
+2026-12-21 20:35:40,Hubzu|94617830895,2926 Frankfort Ave El Paso Tx 79930,LIVE(card),,,
+2026-12-21 20:35:46,Hubzu|87917830121,3409 Perman Dr Forney Tx 75126,LIVE(card),,,
+2026-12-21 20:35:50,Hubzu|94317835578,3500 Dusty Miller Rd Aubrey Tx 76227,LIVE(card),,,
+2026-12-21 20:35:41,Auction.com|2231680,717 N Floyd Ave Tulia Tx 2231680,UNKNOWN,,,
+2026-12-21 20:36:14,Hubzu|501652085631,145 Addax Dr San Antonio Tx 78213,LIVE(card),,,
+2026-12-21 20:36:14,Hubzu|501413660933,3715 Newton Bay San Antonio Tx 78223,LIVE(card),,,
+2026-12-21 20:36:14,Hubzu|94517718263,16202 Marcelia Drive Houston Tx 77049,LIVE(card),,,
