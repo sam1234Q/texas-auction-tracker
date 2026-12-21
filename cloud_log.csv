@@ -39845,3 +39845,83 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-21 11:08:29,Auction.com|2227553,3004 Frio Rd Oak Point Tx 2227553,UNKNOWN,,,
 2026-12-21 11:08:33,ServiceLink|6101-greenough-ct-corpus-christi-78414-tx-united-states-cwt,6101 Greenough Ct,LIVE,318500.0,,Met
 2026-12-21 11:08:30,Auction.com|2241373,3422 William Penn Dr San Antonio Tx 2241373,UNKNOWN,,,
+2026-12-21 11:08:16,Auction.com|2208574,1309 N Fielder Rd Arlington Tx 2208574,UNKNOWN,,,
+2026-12-21 11:08:34,ServiceLink|2005-bolton-st-longview-75602-tx-united-states-cwt,2005 Bolton St,LIVE,74000.0,,Not met
+2026-12-21 11:08:16,Auction.com|2194002,2647 Materhorn Dr Dallas Tx 2194002,UNKNOWN,,,
+2026-12-21 11:08:35,ServiceLink|13725-lago-vista-ave-horizon-city-79928-tx-united-states-cwt,13725 Lago Vista Ave,LIVE,167000.0,,Not met
+2026-12-21 11:08:35,Auction.com|2238961,8626 Winters Edge Dr Richmond Tx 2238961,LIVE,85000.0,86400,
+2026-12-21 11:08:22,Auction.com|2208199,8700 Shadow Trace Dr Fort Worth Tx 2208199,UNKNOWN,,,
+2026-12-21 11:08:37,ServiceLink|569-e-blue-diamond-st-odessa-79766-tx-united-states-cwt,569 E Blue Diamond St,LIVE,57000.0,,Not met
+2026-12-21 11:08:37,ServiceLink|8710-havana-dr-texas-city-77591-tx-united-states-cwt,8710 Havana Dr,LIVE,118000.0,,Not met
+2026-12-21 11:08:36,ServiceLink|2115-breezeway-ln-pearland-77584-tx-united-states-cwt,2115 Breezeway Ln,LIVE,126000.0,,Not met
+2026-12-21 11:08:37,Auction.com|2237004,2335 Spring Hollow Dr Baytown Tx 2237004,LIVE,85000.0,86400,
+2026-12-21 11:08:40,ServiceLink|12611-querida-ct-houston-77045-tx-united-states-cwt,12611 Querida Ct,LIVE,107000.0,,Not met
+2026-12-21 11:08:41,ServiceLink|2307-spring-dusk-ln-spring-77373-tx-united-states-cwt,2307 Spring Dusk Ln,LIVE,61000.0,,Not met
+2026-12-21 11:08:41,ServiceLink|835-s-17th-st-slaton-79364-tx-united-states-cwt,835 S 17Th St,LIVE,62000.0,,Not met
+2026-12-21 11:08:41,ServiceLink|19426-thunder-rock-dr-katy-77449-tx-united-states-cwt,19426 Thunder Rock Dr,LIVE,108000.0,,Not met
+2026-12-21 11:08:42,ServiceLink|5218-ponderosa-ln-corp-christi-78415-tx-united-states-cwt,5218 Ponderosa Ln,LIVE,102000.0,,Not met
+2026-12-21 11:08:41,Auction.com|2237032,14506 Golden Cypress Ln Cypress Tx 2237032,LIVE,85000.0,86400,
+2026-12-21 11:08:45,ServiceLink|3905-red-lantana-st-mission-78573-tx-united-states-cwt,3905 Red Lantana St,LIVE,127000.0,,Not met
+2026-12-21 11:08:46,ServiceLink|714-w-coleman-ave-iowa-park-76367-tx-united-states-cwt,714 W Coleman Ave,LIVE,70000.0,,Not met
+2026-12-21 11:08:46,ServiceLink|1007-n-7th-st-ballinger-76821-tx-united-states-cwt,1007 N 7Th St,LIVE,54000.0,,Not met
+2026-12-21 11:08:48,ServiceLink|15214-ripplewind-ln-houston-77068-tx-united-states-cwt,15214 Ripplewind Ln,LIVE,182000.0,,Not met
+2026-12-21 11:08:47,ServiceLink|3065-timber-ridge-dr-anna-75409-tx-united-states-cwt,3065 Timber Ridge Dr,LIVE,221000.0,,Met
+2026-12-21 11:08:48,Auction.com|2247702,14506 Golden Cypress Ln Cypress Tx 2247702,LIVE,85000.0,86400,
+2026-12-21 11:08:50,ServiceLink|1518-roaring-springs-ln-seabrook-77586-tx-united-states-cwt,1518 Roaring Springs Ln,LIVE,130000.0,,Not met
+2026-12-21 11:08:51,ServiceLink|427-cheyenne-ave-canadian-79014-tx-united-states-cwt,427 Cheyenne Ave,LIVE,36500.0,,Not met
+2026-12-21 11:08:51,Hubzu|94317864203,3254 Deckard Dr Royse City Tx 75189,LIVE,,,
+2026-12-21 11:08:51,ServiceLink|3603-roseberry-dr-la-porte-77571-tx-united-states-cwt,3603 Roseberry Dr,LIVE,187000.0,,Met
+2026-12-21 11:08:55,Hubzu|94317725338,19510 Cabra Ct Katy Tx 77449,LIVE,,,
+2026-12-21 11:09:01,Auction.com|2237036,10410 Winter Orchid Way Houston Tx 2237036,LIVE,85000.0,86400,
+2026-12-21 11:08:54,Hubzu|00016811129,2985 Rodriguez St Eagle Pass Tx 78852,UNKNOWN,,,
+2026-12-21 11:09:11,Auction.com|2247688,2335 Spring Hollow Dr Baytown Tx 2247688,LIVE,85000.0,86400,
+2026-12-21 11:08:55,Auction.com|2231894,200 E Sarah Ave Longview Tx 2231894,UNKNOWN,,,
+2026-12-21 11:08:55,Auction.com|2203524,1805 Courtney Rd Navasota Tx 2203524,UNKNOWN,,,
+2026-12-21 11:08:52,Auction.com|2241939,7532 Blue Sage Cir Fort Worth Tx 2241939,UNKNOWN,,,
+2026-12-21 11:08:54,Auction.com|2219187,19614 Hurst Wood Dr Humble Tx 2219187,UNKNOWN,,,
+2026-12-21 11:09:14,Hubzu|94617886909,14007 Briar Pl Dr Houston Tx 77077,LIVE,,,
+2026-12-21 11:09:13,Auction.com|2244777,401 Lake Weatherford Mckinney Tx 2244777,LIVE,85000.0,86400,
+2026-12-21 11:09:14,Auction.com|2251913,5818 Tautenhahn Rd Houston Tx 2251913,LIVE,85000.0,86400,
+2026-12-21 11:09:13,Auction.com|2251946,1625 39Th St Galveston Tx 2251946,LIVE,85000.0,86400,
+2026-12-21 11:09:05,Auction.com|2218087,2411 Rawlins Ln Venus Tx 2218087,UNKNOWN,,,
+2026-12-21 11:09:14,Auction.com|2220024,2711 Trinity Ridge St Mansfield Tx 2220024,UNKNOWN,,,
+2026-12-21 11:09:15,Auction.com|2221785,105 W Hopper St Alvarado Tx 2221785,UNKNOWN,,,
+2026-12-21 11:09:18,Auction.com|2230854,11528 Celestial Ct Lorena Tx 2230854,UNKNOWN,,,
+2026-12-21 11:09:31,Auction.com|2238968,613 Carriagehouse Ln Garland Tx 2238968,LIVE,85000.0,86400,
+2026-12-21 11:09:31,Auction.com|2237019,12310 Zenyatta Dr Buda Tx 2237019,LIVE,85000.0,86400,
+2026-12-21 11:09:18,Auction.com|2238822,918 Kelso Dr Copperas Cove Tx 2238822,UNKNOWN,,,
+2026-12-21 11:09:17,Auction.com|2226202,2760 Chimney Rock Rd Burleson Tx 2226202,UNKNOWN,,,
+2026-12-21 11:09:21,Auction.com|2213725,109 Oliver Wendell Ct Mount Vernon Tx 2213725,UNKNOWN,,,
+2026-12-21 11:09:34,Auction.com|2274487,2507 Boyd Rd Port Lavaca Tx 2274487,LIVE,85000.0,86400,
+2026-12-21 11:09:35,Auction.com|2274786,600 Plano St Sulphur Springs Tx 2274786,LIVE,85000.0,86400,
+2026-12-21 11:09:39,Auction.com|2251987,1401 Indian Camp Rd Weatherford Tx 2251987,LIVE,85000.0,86400,
+2026-12-21 11:09:34,Auction.com|2204046,2521 Marsha Ln Royse City Tx 2204046,UNKNOWN,,,
+2026-12-21 11:09:35,Auction.com|2204261,3157 Vineyard Tyler Tx 2204261,UNKNOWN,,,
+2026-12-21 11:09:34,Auction.com|2202431,1509 Dryden Ave Copperas Cove Tx 2202431,UNKNOWN,,,
+2026-12-21 11:09:37,Auction.com|2230758,114 Pecanwood Pl Port Lavaca Tx 2230758,UNKNOWN,,,
+2026-12-21 11:09:51,Auction.com|2252014,4312 Bois D Arc St Greenville Tx 2252014,LIVE,85000.0,86400,
+2026-12-21 11:09:38,Auction.com|2239309,300 County Road 307 Floresville Tx 2239309,UNKNOWN,,,
+2026-12-21 11:09:42,Auction.com|2220027,513 Webb Ave Teague Tx 2220027,UNKNOWN,,,
+2026-12-21 11:09:58,Auction.com|2250616,6822 Regal Lakes Dr Katy Tx 2250616,LIVE,85000.0,86400,
+2026-12-21 11:10:00,Auction.com|2252069,6822 Regal Lakes Dr Katy Tx 2252069,LIVE,85000.0,86400,
+2026-12-21 11:09:51,Auction.com|2189243,2616 S 15Th St Waco Tx 2189243,UNKNOWN,,,
+2026-12-21 11:09:52,Auction.com|2218482,8909 Pine Forest Dr Rowlett Tx 2218482,UNKNOWN,,,
+2026-12-21 11:10:07,Auction.com|2238942,4312 Bois D Arc St Greenville Tx 2238942,LIVE,85000.0,86400,
+2026-12-21 11:09:54,Auction.com|2223572,17827 Fireside Dr Spring Tx 2223572,UNKNOWN,,,
+2026-12-21 11:10:08,Auction.com|2247694,12310 Zenyatta Dr Buda Tx 2247694,LIVE,85000.0,86400,
+2026-12-21 11:10:10,Hubzu|94617866059,107 Rendezvous Trl Amarillo Tx 79108,LIVE,,,
+2026-12-21 11:09:55,Auction.com|2226665,232 Cherry Vine Dr Buda Tx 2226665,UNKNOWN,,,
+2026-12-21 11:09:55,Auction.com|2231382,180 Zion Dr Kyle Tx 2231382,UNKNOWN,,,
+2026-12-21 11:10:04,Auction.com|2219546,463 Wilshire Rd San Marcos Tx 2219546,UNKNOWN,,,
+2026-12-21 11:10:10,Auction.com|2234049,1208 W Avenue E Copperas Cove Tx 2234049,UNKNOWN,,,
+2026-12-21 11:10:11,Auction.com|2190019,100 Dolly St San Marcos Tx 2190019,UNKNOWN,,,
+2026-12-21 11:10:26,Auction.com|2251947,3506 Cove View Blvd Galveston Tx 2251947,LIVE,85000.0,86400,
+2026-12-21 11:10:11,Auction.com|2221284,3617 S Roberts St Amarillo Tx 2221284,UNKNOWN,,,
+2026-12-21 11:10:12,Auction.com|2229852,4535 Triggs Trce Tyler Tx 2229852,UNKNOWN,,,
+2026-12-21 11:10:12,Auction.com|2185819,1901 Suanne Dr Tyler Tx 2185819,UNKNOWN,,,
+2026-12-21 11:10:28,Auction.com|2254311,401 Lake Weatherford Mckinney Tx 2254311,LIVE,85000.0,86400,
+2026-12-21 11:10:28,Auction.com|2254325,1743 Woodway Dr New Caney Tx 2254325,LIVE,85000.0,86400,
+2026-12-21 11:10:28,Auction.com|2254327,4707 Valleyview Dr Mansfield Tx 2254327,LIVE,85000.0,86400,
+2026-12-21 11:10:29,Auction.com|2254257,2335 Spring Hollow Dr Baytown Tx 2254257,LIVE,85000.0,86400,
+2026-12-21 11:10:28,Auction.com|2227432,7203 Pittswood Ln Houston Tx 2227432,UNKNOWN,,,
+2026-12-21 11:10:20,Auction.com|2217008,1209 Becky Dr Willow Park Tx 2217008,UNKNOWN,,,
