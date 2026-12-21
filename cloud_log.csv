@@ -33712,3 +33712,10 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-21 22:19:23,Auction.com|2237015,2409 Drifting Leaf Dr Cedar Park Tx 2237015,LIVE,175000.0,86400,
 2026-12-21 22:19:25,Hubzu|94317861146,1506 45Th St Lubbock Tx 79412,LIVE,,,
 2026-12-21 22:19:28,Hubzu|94617866071,319 Valley Spring Dr Arlington Tx 76018,LIVE,,,
+2026-12-21 22:21:03,Hubzu|94617698145,4222 Autumn Meadow Dr Katy Tx 77449,LIVE(card),,,
+2026-12-21 22:21:03,Hubzu|94317861146,1506 45Th St Lubbock Tx 79412,LIVE(card),,,
+2026-12-21 22:21:06,Hubzu|94617831337,113 Old Bridge Lk Houston Tx 77069,LIVE(card),,,
+2026-12-21 22:21:10,Hubzu|94617866071,319 Valley Spring Dr Arlington Tx 76018,LIVE(card),,,
+2026-12-21 22:21:09,Auction.com|2247202,7085 Horseshoe Bend Trl Weatherford Tx 2247202,LIVE,175000.0,86400,
+2026-12-21 22:21:52,Xome|430167451,7718 Meadowyork St Houston Tx 77037 430167451,UPCOMING,,401880,Not met
+2026-12-21 22:21:53,Xome|430167489,707 Colonial Ln Killeen Tx 76543 430167489,UPCOMING,,401880,Not met
