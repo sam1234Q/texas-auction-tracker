@@ -31104,3 +31104,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-22 03:41:16,Hubzu|94617866142,16713 Marcello Dr Pflugerville Tx 78660,LIVE(card),,,
 2026-12-22 03:43:45,Hubzu|9321813311,309 Mcdaniel St Mineola Tx 75773,LIVE,,62513,
 2026-12-22 03:44:00,Hubzu|91717181683,4135 Griffing Dr Port Arthur Tx 77642,LIVE,,51358,
+2026-12-22 03:44:45,Hubzu|9321813311,309 Mcdaniel St Mineola Tx 75773,LIVE(card),54800.0,62456,
+2026-12-22 03:44:55,Hubzu|91717181683,4135 Griffing Dr Port Arthur Tx 77642,LIVE(card),,51306,
+2026-12-22 03:45:35,Hubzu|94617908448,1904 N Mission Cir Friendswood Tx 77546,LIVE,,,
+2026-12-22 03:46:00,Hubzu|94317789582,596 Devon St Beaumont Tx 77707,LIVE,,,
