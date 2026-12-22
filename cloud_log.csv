@@ -37770,3 +37770,7 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-22 17:41:04,Hubzu|94617698283,6034 Mueller Rd La Grange Tx 78945,LIVE,,,
 2026-12-22 17:41:25,Hubzu|94317863804,11935 Harborside Drift Way Humble Tx 77346,LIVE,,,
 2026-12-22 17:41:26,Auction.com|2271614,416 Friery St Dayton Tx 2271614,UNKNOWN,,,
+2026-12-22 17:41:55,Auction.com|2221104,11525 White River Dr Aubrey Tx 2221104,LIVE,200000.0,8580,Not met
+2026-12-22 17:42:28,Hubzu|94317863804,11935 Harborside Drift Way Humble Tx 77346,LIVE(card),,,
+2026-12-22 17:42:37,Hubzu|91717907227,4337 Russet Elm Ln Richmond Tx 77469,LIVE(card),,,
+2026-12-22 17:42:50,Hubzu|94617698283,6034 Mueller Rd La Grange Tx 78945,LIVE(card),,,
