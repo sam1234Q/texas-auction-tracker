@@ -37030,3 +37030,5 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-25 21:45:28,Hubzu|92517919152,4005 Westchester Dr Orange Tx 77630,LIVE(card),,,
 2026-12-25 21:50:16,Hubzu|501254913373,8040 Willow Creek Drive Beaumont Tx 77707,LIVE,,256182,
 2026-12-25 21:50:16,Hubzu|501776822563,16740 Stonefield Montgomery Tx 77316,LIVE,,256180,
+2026-12-25 21:52:27,Hubzu|501254913373,8040 Willow Creek Drive Beaumont Tx 77707,LIVE(card),230000.0,,
+2026-12-25 21:52:27,Hubzu|501776822563,16740 Stonefield Montgomery Tx 77316,LIVE(card),122000.0,,
