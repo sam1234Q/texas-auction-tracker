@@ -32810,3 +32810,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-26 20:08:30,Auction.com|2252411,1608 W Kerr Pass Leander Tx 2252411,LIVE,135000.0,172800,
 2026-12-26 20:08:40,Auction.com|2256503,12303 Oralia Dr Houston Tx 2256503,LIVE,135000.0,172800,
 2026-12-26 20:09:37,Hubzu|94317653320,402 E 96Th St Odessa Tx 79765,LIVE,,,
+2026-12-26 20:10:40,Hubzu|94317653320,402 E 96Th St Odessa Tx 79765,LIVE(card),,,
+2026-12-26 20:10:44,Hubzu|94617887221,535 Firnat St Houston Tx 77022,LIVE(card),,,
+2026-12-26 20:10:47,Hubzu|94617861743,108 N Gordon Dr Crockett Tx 75835,LIVE(card),,,
+2026-12-26 20:10:49,Hubzu|94317865316,5909 Crestberry Ln Sachse Tx 75048,LIVE,,,
+2026-12-26 20:10:58,Hubzu|94617651322,605 Squires Row San Antonio Tx 78213,LIVE,,,
