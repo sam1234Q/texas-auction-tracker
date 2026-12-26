@@ -31892,3 +31892,8 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-26 18:59:19,Hubzu|94317789258,15662 Briar Forest Dr Conroe Tx 77306,LIVE,,,
 2026-12-26 19:04:19,Hubzu|94617831335,5307 Stratton Dr Dallas Tx 75241,LIVE,,,
 2026-12-26 19:05:48,Hubzu|94617866142,16713 Marcello Dr Pflugerville Tx 78660,LIVE,,,
+2026-12-26 19:06:19,Hubzu|94617698288,4907 Silver Frost Dr Houston Tx 77066,LIVE,,,
+2026-12-26 19:06:55,Hubzu|94617698288,4907 Silver Frost Dr Houston Tx 77066,LIVE(card),,,
+2026-12-26 19:07:08,Hubzu|94617831335,5307 Stratton Dr Dallas Tx 75241,LIVE(card),,,
+2026-12-26 19:07:17,Hubzu|94617866142,16713 Marcello Dr Pflugerville Tx 78660,LIVE(card),,,
+2026-12-26 19:07:13,Auction.com|2266682,708 Jupiter Ave Granbury Tx 2266682,UPCOMING,,859958,
