@@ -34023,3 +34023,12 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-28 17:14:02,ServiceLink|13917-w-county-road-178-odessa-79766-tx-united-states-cwt,13917 W County Road 178,LIVE,166000.0,,Not met
 2026-12-28 17:15:06,Auction.com|2264026,173 Buena Fortuna Rd Elgin Tx 2264026,UPCOMING,2500.0,414000,
 2026-12-28 17:15:12,Auction.com|2266700,314 Peyton Ave Alice Tx 2266700,UPCOMING,2500.0,414000,
+2026-12-28 17:16:11,Hubzu|94617861756,9319 Noel St Houston Tx 77033,LIVE,,,
+2026-12-28 17:16:15,Hubzu|94317871136,13714 Madera Bend Lane Rosharon Tx 77583,LIVE,,,
+2026-12-28 17:16:46,Hubzu|94617861756,9319 Noel St Houston Tx 77033,LIVE(card),,,
+2026-12-28 17:17:02,Hubzu|94317871136,13714 Madera Bend Lane Rosharon Tx 77583,LIVE(card),,,
+2026-12-28 17:17:10,ServiceLink|9829-s-lovell-ave-odessa-79766-tx-united-states-cwt,9829 S Lovell Ave,LIVE,128000.0,,Not met
+2026-12-28 17:17:23,ServiceLink|5610-tyler-st-vidor-77662-tx-united-states-cwt,5610 Tyler St,LIVE,142000.0,,Not met
+2026-12-28 17:17:29,ServiceLink|2829-county-road-158-w-overton-75684-tx-united-states-cwt,2829 County Road 158 W,LIVE,107000.0,,Not met
+2026-12-28 17:17:31,ServiceLink|212-staples-dr-baytown-77523-tx-united-states-cwt,212 Staples Dr,LIVE,158000.0,,Not met
+2026-12-28 17:17:32,ServiceLink|1212-n-grant-dr-sherman-75092-tx-united-states-cwt,1212 N Grant Dr,LIVE,93000.0,,Not met
