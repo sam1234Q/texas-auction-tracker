@@ -33725,3 +33725,10 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-28 16:45:41,Hubzu|501716206320,32516 El Preseno San Benito Tx 78586,LIVE,,15257,
 2026-12-28 16:45:48,Hubzu|501530079442,1501 Beefmaster Mercedes Tx 78570,LIVE,,15249,
 2026-12-28 16:46:21,Hubzu|501407742191,226 Edge Ave San Antonio Tx 78223,LIVE(card),167000.0,15220,
+2026-12-28 16:46:29,Hubzu|50131431841,4803 Hamilton Wolfe Unit 310 San Antonio Tx 78240,LIVE,,101608,
+2026-12-28 16:46:37,Hubzu|501716206320,32516 El Preseno San Benito Tx 78586,LIVE(card),437000.0,15205,
+2026-12-28 16:46:37,Hubzu|501530079442,1501 Beefmaster Mercedes Tx 78570,LIVE(card),128000.0,15205,
+2026-12-28 16:46:43,Hubzu|50131431841,4803 Hamilton Wolfe Unit 310 San Antonio Tx 78240,LIVE(card),74000.0,,
+2026-12-28 16:47:21,ServiceLink|3307-nebraska-ave-dallas-75216-tx-united-states-cwt,3307 Nebraska Ave,LIVE,119000.0,,Not met
+2026-12-28 16:47:34,Hubzu|94517719279,7333 N 5Th Street Mc Allen Tx 78504,LIVE(card),,,
+2026-12-28 16:48:04,ServiceLink|1021-w-wildwood-village-mills-77663-tx-united-states-cwt,1021 W Wildwood,LIVE,86000.0,,Not met
