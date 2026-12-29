@@ -36563,3 +36563,20 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-29 14:22:43,Auction.com|2264426,2623 Cypressvine Dr Houston Tx 2264426,LIVE,151000.0,7200,Not met
 2026-12-29 14:23:07,Auction.com|2248067,13654 Garden Grove Ct Houston Tx 2248067,UNKNOWN,,,
 2026-12-29 14:23:22,Auction.com|2282253,2623 Cypressvine Dr Houston Tx 2282253,LIVE,151000.0,7200,Not met
+2026-12-29 14:23:31,Auction.com|2282339,184 Paradise Ln Lakehills Tx 2282339,UNKNOWN,,,
+2026-12-29 14:23:52,Auction.com|2271413,4002 University Grove St Houston Tx 2271413,LIVE,225000.0,21000,Not met
+2026-12-29 14:23:57,Auction.com|2271416,9029 W Sterling Dr Pearland Tx 2271416,LIVE,285000.0,21060,Not met
+2026-12-29 14:23:53,Hubzu|501776822563,16740 Stonefield Montgomery Tx 77316,UNKNOWN,,,
+2026-12-29 14:24:08,Auction.com|2271424,4529 Tiddle Ln Pflugerville Tx 2271424,LIVE,230000.0,21060,Not met
+2026-12-29 14:24:04,Auction.com|2250984,235 Benita St San Antonio Tx 2250984,UNKNOWN,,,
+2026-12-29 14:24:22,Hubzu|501652085631,145 Addax Dr San Antonio Tx 78213,UNKNOWN,,,
+2026-12-29 14:24:12,Hubzu|501801708877,1513 Thompson Rd Mission Tx 78573,UNKNOWN,,,
+2026-12-29 14:24:23,Auction.com|2271428,837 Margay Loop Seguin Tx 2271428,LIVE,107700.0,21120,Not met
+2026-12-29 14:24:26,Auction.com|2271430,409 Sky Harbour Ct Granbury Tx 2271430,LIVE,290000.0,21780,Not met
+2026-12-29 14:24:29,Auction.com|2271431,2776 Santa Barbara Loop Round Rock Tx 2271431,LIVE,300000.0,21120,Not met
+2026-12-29 14:24:32,Auction.com|2270945,16123 Jast Dr Cypress Tx 2270945,LIVE,25000.0,172800,
+2026-12-29 14:24:32,Auction.com|2271435,1901 Yellowstone Ln Corinth Tx 2271435,LIVE,245000.0,21120,Not met
+2026-12-29 14:25:21,Auction.com|2220900,2776 Santa Barbara Loop Round Rock Tx 2220900,LIVE,300000.0,21060,Not met
+2026-12-29 14:25:36,Hubzu|501652085631,145 Addax Dr San Antonio Tx 78213,LIVE(card),,,
+2026-12-29 14:25:36,Hubzu|501801708877,1513 Thompson Rd Mission Tx 78573,LIVE(card),,,
+2026-12-29 14:25:36,Hubzu|501776822563,16740 Stonefield Montgomery Tx 77316,LIVE(card),,,
