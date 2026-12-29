@@ -31501,3 +31501,6 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-29 00:04:02,Hubzu|94617861756,9319 Noel St Houston Tx 77033,LIVE,,,
 2026-12-29 00:04:04,Hubzu|94317871136,13714 Madera Bend Lane Rosharon Tx 77583,LIVE,,,
 2026-12-29 00:05:07,ServiceLink|5610-tyler-st-vidor-77662-tx-united-states-cwt,5610 Tyler St,LIVE,162000.0,,Not met
+2026-12-29 00:05:41,Auction.com|2291254,613 Prairie Gulch Dr Fort Worth Tx 2291254,LIVE,100000.0,57600,Not met
+2026-12-29 00:05:49,Hubzu|94617861756,9319 Noel St Houston Tx 77033,LIVE(card),,,
+2026-12-29 00:06:02,Hubzu|94317871136,13714 Madera Bend Lane Rosharon Tx 77583,LIVE(card),,,
