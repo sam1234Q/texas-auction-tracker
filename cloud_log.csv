@@ -34620,3 +34620,49 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-30 11:35:29,Hubzu|94617861756,9319 Noel St Houston Tx 77033,LIVE,,,
 2026-12-30 11:35:35,Hubzu|94317871136,13714 Madera Bend Lane Rosharon Tx 77583,LIVE,,,
 2026-12-30 11:36:41,Auction.com|2292081,5379 Fm 563 Rd Liberty Tx 2292081,LIVE,2500.0,31440,Not met
+2026-12-30 11:38:18,Auction.com|2294505,12024 Ranch Trl Amarillo Tx 2294505,LIVE,85000.0,30360,Not met
+2026-12-30 11:38:18,Auction.com|2294529,705 Armbrecht St Winters Tx 2294529,LIVE,2500.0,30540,Not met
+2026-12-30 11:38:19,Auction.com|2294544,520 S Texas State Highway 87 Newton Tx 2294544,LIVE,80000.0,30660,Not met
+2026-12-30 11:38:20,Hubzu|501649684151,2007 Brookmont Conroe Tx 77301,LIVE,,33696,
+2026-12-30 11:38:20,Auction.com|2268021,10602 Mills Flat St Houston Tx 2268021,LIVE,100000.0,20280,Not met
+2026-12-30 11:38:20,Auction.com|2294547,1187 S Benson Loop Uvalde Tx 2294547,LIVE,2500.0,30660,Not met
+2026-12-30 11:38:21,Auction.com|2294598,1640 Orange St Vidor Tx 2294598,LIVE,55000.0,31140,Not met
+2026-12-30 11:38:23,Auction.com|2294600,507 An County Road 155 Elkhart Tx 2294600,LIVE,80000.0,31140,Not met
+2026-12-30 11:38:24,Auction.com|2185175,17705 Prairie Land Way Manor Tx 2185175,LIVE,175000.0,31380,Not met
+2026-12-30 11:38:25,Auction.com|2270403,301 E Williams St Bowie Tx 2270403,LIVE,70000.0,31380,Not met
+2026-12-30 11:38:24,Auction.com|2184709,301 E Williams St Bowie Tx 2184709,LIVE,70000.0,31380,Not met
+2026-12-30 11:38:25,Auction.com|2270404,17705 Prairie Land Way Manor Tx 2270404,LIVE,175000.0,31380,Not met
+2026-12-30 11:38:27,Auction.com|2243600,2814 Oat Harvest Ct Houston Tx 2243600,LIVE,2500.0,21600,Not met
+2026-12-30 11:38:28,Auction.com|2238165,5208 Texas Highway 19 N Sulphur Springs Tx 2238165,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:29,Auction.com|2233321,2825 Handley Dr Fort Worth Tx 2233321,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:29,Auction.com|2253275,5208 Texas Highway 19 N Sulphur Springs Tx 2253275,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:31,Auction.com|2233313,3005 Arnold Hills Rd Kemp Tx 2233313,LIVE,72500.0,20160,Not met
+2026-12-30 11:38:31,Auction.com|2262408,5208 Texas Highway 19 N Sulphur Springs Tx 2262408,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:33,Auction.com|2255217,7334 Placid Valley Dr San Antonio Tx 2255217,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:32,Auction.com|2262427,2825 Handley Dr Fort Worth Tx 2262427,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:32,Auction.com|2256206,3005 Arnold Hills Rd Kemp Tx 2256206,LIVE,72500.0,20160,Not met
+2026-12-30 11:38:33,Auction.com|2262451,7334 Placid Valley Dr San Antonio Tx 2262451,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:35,Auction.com|2262457,3005 Arnold Hills Rd Kemp Tx 2262457,LIVE,72500.0,20160,Not met
+2026-12-30 11:38:36,Auction.com|2267931,5208 Texas Highway 19 N Sulphur Springs Tx 2267931,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:37,Auction.com|2267982,2825 Handley Dr Fort Worth Tx 2267982,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:38,Auction.com|2267999,3005 Arnold Hills Rd Kemp Tx 2267999,LIVE,72500.0,20160,Not met
+2026-12-30 11:38:37,Auction.com|2267990,7334 Placid Valley Dr San Antonio Tx 2267990,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:40,Auction.com|2276543,5208 Texas Highway 19 N Sulphur Springs Tx 2276543,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:40,Auction.com|2268065,2814 Oat Harvest Ct Houston Tx 2268065,LIVE,2500.0,21600,Not met
+2026-12-30 11:38:41,Auction.com|2276559,7334 Placid Valley Dr San Antonio Tx 2276559,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:42,Auction.com|2276572,3005 Arnold Hills Rd Kemp Tx 2276572,LIVE,72500.0,20160,Not met
+2026-12-30 11:38:42,Auction.com|2276581,2825 Handley Dr Fort Worth Tx 2276581,LIVE,2500.0,20160,Not met
+2026-12-30 11:38:43,Auction.com|2276660,2814 Oat Harvest Ct Houston Tx 2276660,LIVE,2500.0,21600,Not met
+2026-12-30 11:38:44,Auction.com|2284857,7334 Placid Valley Dr San Antonio Tx 2284857,LIVE,2500.0,20220,Not met
+2026-12-30 11:38:44,Auction.com|2284865,3005 Arnold Hills Rd Kemp Tx 2284865,LIVE,72500.0,20160,Not met
+2026-12-30 11:38:46,Auction.com|2284893,2825 Handley Dr Fort Worth Tx 2284893,LIVE,2500.0,20160,Not met
+2026-12-30 11:38:46,Auction.com|2253312,2825 Handley Dr Fort Worth Tx 2253312,LIVE,2500.0,20160,Not met
+2026-12-30 11:38:47,Auction.com|2284961,2814 Oat Harvest Ct Houston Tx 2284961,LIVE,2500.0,21600,Not met
+2026-12-30 11:38:47,Auction.com|2262380,56 Vinca Ct Lake Jackson Tx 2262380,LIVE,47000.0,20220,Not met
+2026-12-30 11:38:48,Auction.com|2233339,1511 Villa Flores San Antonio Tx 2233339,LIVE,85000.0,20280,Not met
+2026-12-30 11:38:50,Auction.com|2233312,222 Serna Park San Antonio Tx 2233312,LIVE,2500.0,20160,Not met
+2026-12-30 11:38:50,Auction.com|2201416,4305 Jana Dr Fort Worth Tx 2201416,LIVE,2500.0,12120,Not met
+2026-12-30 11:38:51,Auction.com|2253252,222 Serna Park San Antonio Tx 2253252,LIVE,2500.0,20160,Not met
+2026-12-30 11:38:52,Auction.com|2262384,1511 Villa Flores San Antonio Tx 2262384,LIVE,85000.0,20280,Not met
+2026-12-30 11:38:53,Auction.com|2262397,222 Serna Park San Antonio Tx 2262397,LIVE,2500.0,20160,Not met
+2026-12-30 11:38:53,Auction.com|2267908,222 Serna Park San Antonio Tx 2267908,LIVE,2500.0,20160,Not met
