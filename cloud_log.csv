@@ -38302,3 +38302,10 @@ time,id,address,status,bid,seconds_left,reserve
 2026-12-31 21:59:20,Hubzu|94317580817,333 Munson Ct Angleton Tx 77515,LIVE,,586837,
 2026-12-31 21:59:23,Hubzu|87917811351,17323 Wigeon Way Dr Humble Tx 77396,LIVE,,,
 2026-12-31 21:59:21,Auction.com|2232758,1212 S Bryan St Amarillo Tx 2232758,UPCOMING,89240.0,259200,
+2026-12-31 22:00:03,Auction.com|2284263,5452 Santiago Roque Dr El Paso Tx 2284263,LIVE,274501.0,,Not met
+2026-12-31 22:00:30,Hubzu|94317580817,333 Munson Ct Angleton Tx 77515,LIVE(card),,,
+2026-12-31 22:00:36,Hubzu|94617784940,8511 Tanager Ct Missouri City Tx 77459,LIVE,,,
+2026-12-31 22:00:37,Hubzu|94317749580,213 Timber Dr Victoria Tx 77904,LIVE,,,
+2026-12-31 22:00:40,Hubzu|94617784940,8511 Tanager Ct Missouri City Tx 77459,LIVE(card),,,
+2026-12-31 22:00:40,Hubzu|94317679210,3514 Covey Trail Dr Missouri City Tx 77459,LIVE,,,
+2026-12-31 22:01:30,Auction.com|2255328,1309 Sherry Ln Early Tx 2255328,UPCOMING,2500.0,396000,
