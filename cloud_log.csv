@@ -35031,3 +35031,7 @@ time,id,address,status,bid,seconds_left,reserve
 2027-01-01 18:51:40,Hubzu|93917494683,100 S Levy St Pilot Point Tx 76258,LIVE,,515298,
 2027-01-01 18:51:35,Hubzu|91717181683,4135 Griffing Dr Port Arthur Tx 77642,LIVE,,515289,
 2027-01-01 18:51:55,Hubzu|94317789258,15662 Briar Forest Dr Conroe Tx 77306,LIVE,,,
+2027-01-01 18:53:15,Hubzu|94517742615,212 Fifth St Odem Tx 78370,LIVE(card),,,
+2027-01-01 18:53:25,Hubzu|93917494683,100 S Levy St Pilot Point Tx 76258,LIVE(card),,,
+2027-01-01 18:53:30,Hubzu|91717181683,4135 Griffing Dr Port Arthur Tx 77642,LIVE(card),,,
+2027-01-01 18:53:35,Hubzu|94617866059,107 Rendezvous Trl Amarillo Tx 79108,LIVE(card),,,
