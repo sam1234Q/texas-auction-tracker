@@ -33603,3 +33603,8 @@ time,id,address,status,bid,seconds_left,reserve
 2027-01-02 02:27:14,Hubzu|91716822605,219 Middlebury Dr San Antonio Tx 78217,LIVE,,0,
 2027-01-02 02:28:45,Hubzu|91716978698,16210 Bantam Ridge Ct Houston Tx 77053,LIVE,,574260,
 2027-01-02 02:28:59,Hubzu|501938942522,8803 Pertshire St San Antonio Tx 78254,LIVE,,325859,
+2027-01-02 02:30:31,Hubzu|501938942522,8803 Pertshire St San Antonio Tx 78254,LIVE(card),239000.0,,
+2027-01-02 02:30:35,Hubzu|94317602536,52 Banyan Ct Lake Jackson Tx 77566,LIVE(card),,,
+2027-01-02 02:30:53,Hubzu|91716822605,219 Middlebury Dr San Antonio Tx 78217,LIVE(card),,,
+2027-01-02 02:30:53,Hubzu|91716978698,16210 Bantam Ridge Ct Houston Tx 77053,LIVE(card),,,
+2027-01-02 02:31:19,Hubzu|94517742615,212 Fifth St Odem Tx 78370,LIVE,,505706,
